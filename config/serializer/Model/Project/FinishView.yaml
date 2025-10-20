@@ -1,0 +1,8 @@
+App\Model\Project\FinishView:
+    attributes:
+        id:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        reference:
+            groups: ['api_response']

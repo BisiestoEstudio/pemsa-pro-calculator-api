@@ -1,0 +1,44 @@
+App\Model\Project\TrayView:
+    attributes:
+        id:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        description:
+            groups: ['api_response']
+        image:
+            groups: ['api_response']
+        finishId:
+            groups: ['api_response']
+        flange:
+            groups: ['api_response']
+        width:
+            groups: ['api_response']
+        clientReference:
+            groups: ['api_response']
+        weight:
+            groups: ['api_response']
+        usefulSection:
+            groups: ['api_response']
+        systemId:
+            groups: ['api_response']
+        maxLoad:
+            groups: ['api_response']
+        totalSection:
+            groups: ['api_response']
+        cablesWeight:
+            groups: ['api_response']
+        catalogs:
+            groups: ['api_response']
+        videos:
+            groups: ['api_response']
+        url:
+            groups: ['api_response']
+        bc3:
+            groups: ['api_response']
+        rvt:
+            groups: ['api_response']
+        acae:
+            groups: ['api_response']
+        xls:
+            groups: ['api_response']

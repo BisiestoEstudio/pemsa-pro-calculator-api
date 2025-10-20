@@ -1,0 +1,103 @@
+{% for index, section in project.sections %}
+  <div class="page">
+    <div class="section">
+      <div class="section__title">
+        {% if section.name is not empty %}
+        {{ section.name }}
+        {% else %}
+        {{ 'SECTION'|trans({'%index%' : index + 1, '%length%': section.length })}}
+        {% endif %}
+      </div>
+      {% if section.notes is not empty %}
+      <div class="section__notes">
+        {{section.notes }}
+      </div>
+      {% endif %}
+      <div class="info-box">
+        <h3>{{ 'PARAMETERS'|trans }}</h3>
+        <hr />
+        <div><strong>{{ 'LENGTH'|trans }}</strong>: {{ section.length|number_format(2, ',', '.') }} m</div>
+        <div>
+          <strong>{{ 'DISTANCE'|trans }}</strong>: {{ section.distance|number_format(2, ',', '.') }} m
+        </div>
+        <div><strong>{{ 'TRAY_SYSTEM'|trans }}</strong>: {{ section.traySystemName }}</div>
+        <div><strong>{{ 'FINISH'|trans }}</strong>: {{ section.finishName }}</div>
+        <div><strong>{{ 'EXTENSION'|trans }}</strong>: {{ section.extension|number_format(2, ',', '.') }}</div>
+      </div>
+      <div class="info-box">
+        <h3>{{ 'SELECTED_CABLES'|trans }}</h3>
+        <hr />
+        <div class="table-responsive cables-table-wrapper">
+          <table class="table table-striped table-bordered cables-table">
+            <thead>
+              <tr>
+                <th>{{ 'MANUFACTURER'|trans }}</th>
+                <th>{{ 'DESIGNATION'|trans }}</th>
+                <th>{{ 'COMMERCIAL_BRAND'|trans }}</th>
+                <th>{{ 'NUMBER_BY_SECTION'|trans }}</th>
+                <th>{{ 'DIAMETER'|trans }}</th>
+                <th>{{ 'WEIGHT'|trans }}</th>
+                <th>{{ 'UNITS'|trans }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for cable in section.cables %}
+              <tr>
+                <td>{{ cable.manufacturer}}</td>
+                <td>{{ cable.name}}</td>
+                <td>{{ cable.brand}}</td>
+                <td>{{ cable.conductingSection}}</td>
+                <td>{{ cable.diameter|number_format(2, ',', '.') }}</td>
+                <td>{{ cable.weight|number_format(2, ',', '.') }}</td>
+                <td>{{ cable.units}}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="info-box">
+        <p>{{ 'WITH_EXTENSION_FACTOR'|trans }}</p>
+        {% if section.totalWeight is not empty %}<div><strong>{{ 'TOTAL_WEIGHT'|trans }}</strong>: {{ section.totalWeight|round(2)|number_format(2, ',', '.') }} kg/m</div>{% endif %}
+        <div><strong>{{ 'REQUIRED_SECTION'|trans }}</strong>: {{ section.totalSection|number_format(2, ',', '.') }} mm2</div>
+        {% if section.maxDiameter is not empty %}<div><strong>{{ 'MAX_DIAMETER'|trans }}</strong>: {{ section.maxDiameter|round(2)|number_format(2, ',', '.') }} mm</div>{% endif %}
+      </div>
+    </div>
+
+    <div class="info-box">
+      <h3>{{ 'SELECTED_TRAY'|trans }}</h3>
+      <hr />
+      {% if section.tray %}
+      <h5>{{ section.tray.clientReference }} - {{ section.tray.name }} - {{ section.length }} m</h5>
+      <div class="row">
+        <div class="col col_double-third">
+          <p>{{ section.tray.description }}</p>
+        </div>
+        <div class="col col_third">
+          <img 
+            src="{{ section.tray.image }}" 
+            alt="{{ section.tray.clientReference}}" 
+            class="project-section__image"
+          />
+        </div>
+      </div>
+      
+      <div><strong>{{ 'USEFUL_SECTION'|trans }}</strong>: {{ section.tray.usefulSection|number_format(2, ',', '.') }} mm2</div>
+      <div><strong>{{ 'MAX_LOAD'|trans }}</strong>: {{ section.tray.maxLoad|round(2)|number_format(2, ',', '.') }} kg/m</div>
+      {% endif %}
+      {% if section.cablesPlacement is not empty %}
+      <div><strong>{{ 'CABLES_PLACEMENT'|trans }}</strong>: {{ section.cablesPlacement.value|trans }}</div>
+      {% endif %}
+      {% if section.maxHeight is not empty %}<div><strong>{{ 'CABLES_HEIGHT'|trans }}</strong>: {{ section.maxHeight|round(2)|number_format(2, ',', '.') }}mm</div>{% endif %}
+    </div>
+
+    {% if section.loadInSpan is not empty and section.loadBySupport is not empty %}
+    <div class="info-box">
+      <h3>{{ 'TOTAL_LOADS'|trans }}</h3>
+      <hr />
+      <div><strong>{{ 'TOTAL_LOADS_V'|trans }}</strong>: {{ section.loadInSpan|round(2)|number_format(2, ',', '.') }} kg</div>
+      <div><strong>{{ 'TOTAL_LOADS_S'|trans }}</strong>: {{ section.loadBySupport|round(2)|number_format(2, ',', '.') }} kg</div>
+    </div>
+    {% endif %}
+  </div>
+{% endfor %}

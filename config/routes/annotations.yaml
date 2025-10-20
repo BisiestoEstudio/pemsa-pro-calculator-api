@@ -1,0 +1,8 @@
+app_api:
+    resource: ../../src/Controller/Api/
+    type: attribute
+    prefix: '/api'
+
+app_admin:
+    resource: ../../src/Controller/Admin/
+    type: attribute

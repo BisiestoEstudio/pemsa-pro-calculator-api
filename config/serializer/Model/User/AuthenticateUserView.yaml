@@ -1,0 +1,6 @@
+App\Model\User\AuthenticateUserView:
+    attributes:
+        token:
+            groups: ['api_response']
+        refreshToken:
+            groups: ['api_response']

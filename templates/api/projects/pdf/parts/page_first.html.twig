@@ -1,0 +1,43 @@
+{% for pageIndex, page in project.sections|batch(3) %}
+<div class="page">
+
+  <div class="section">
+    {% if pageIndex == 0 %}
+    <h1>{{ project.name }}</h1>
+    <p>{{ project.description }}</p>
+    <div class="section__title">
+      {{ 'SUMMARY'|trans }}
+    </div>
+    {% endif %}
+
+    <div class="sections">
+      {% for index, section in page %}
+      <div class="project-section">
+        <div class="row">
+          <div class="col col_half">
+            {% if section.name is not empty %}
+            {{ section.name }}
+            {% else %}
+            {{ 'SECTION'|trans({'%index%' : index + 1, '%length%': section.length })}}
+            {% endif %}
+          </div>
+          {% if section.tray %}
+          <div class="col col_quarter">
+            <p>{{ section.tray.name }} - {{ section.length }}m</p>
+          </div>
+          <div class="col col_quarter">
+            <img 
+              src="{{ section.tray.image }}" 
+              alt="{{ section.tray.clientReference}}" 
+              class="project-section__image"
+            />
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+</div>
+{% endfor %}

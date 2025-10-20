@@ -1,0 +1,4 @@
+App\Model\Project\CableManufacturerView:
+    attributes:
+        name:
+            groups: ['api_response']

@@ -1,0 +1,21 @@
+parameters:
+    app.sales_layer.api_version: "%env(float:SALES_LAYER_API_VERSION)%"
+    app.sales_layer.connector_id: "%env(resolve:SALES_LAYER_CONNECTOR_ID)%"
+    app.sales_layer.secret_key: "%env(resolve:SALES_LAYER_SECRET_KEY)%"
+    app.refresh_token.ttl: "%env(int:JWT_REFRESH_TOKEN_TTL)%"
+    app.jwt.ttl: "%env(int:JWT_TTL)%"
+    app.wordpress.secret_key: "M2Q5NTVmMTVlNjM4YmVhYzE4ZWY5ZGMzZmI0MjJlODUyYzU1YjUwYzU2Yzc2Zg=="
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: "../src/"
+        exclude:
+            - "../src/DependencyInjection/"
+            - "../src/Entity/"
+            - "../src/Kernel.php"
+            - "../src/Model/"
+            - "../src/Enum/"

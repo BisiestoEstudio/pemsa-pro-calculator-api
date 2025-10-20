@@ -1,0 +1,40 @@
+FOOTER_LEGAL: >
+    Toute information contenue dans ce document est la propriété de Pemsa®.
+    Il ne peut être copié, totalement ou partiellement, ni communiqué à des tiers
+    ni utilisé sans l'autorisation explicite et écrite de Pemsa®.
+    Ces documents, totalement ou partiellement, peuvent faire l'objet d'un brevet et/ou être en instance de brevet et
+    donc protégés par les droits de propriété intellectuelle et industrielle.
+    Pemsa, Rejiband, Pemsaband, Inducanal, Rejitech, Megaband, Pemsaflex sont
+    marques déposées propriété de "Pemsa Cable Management, S.A."
+SUMMARY: Résumé du projet
+TOTALS: Totale
+PARAMETERS: Paramètres
+LENGTH: Longueur de section
+DISTANCE: Prend en charge la distance
+TRAY_SYSTEM: Système de plateau
+FINISH: Système de protection
+EXTENSION: Extension (%)
+SELECTED_CABLES: Câble sélectionné
+MANUFACTURER: Fabricant
+DESIGNATION: La désignation
+COMMERCIAL_BRAND: Marque commerciale
+NUMBER_BY_SECTION: NºxSection(mm2)
+DIAMETER: Diamètre (mm)
+WEIGHT: Lester (kg / m)
+UNITS: Unités
+WITH_EXTENSION_FACTOR: Avec ce facteur d'extension
+TOTAL_WEIGHT: Poids total des câbles
+REQUIRED_SECTION: Section totale requise
+MAX_DIAMETER: Diamètre maxi
+SELECTED_TRAY: Plateau sélectionné
+USEFUL_SECTION: Rubrique utile
+MAX_LOAD: Charge maximale
+CABLES_PLACEMENT: Emplacement des câbles
+CABLES_HEIGHT: Hauteur des câbles
+conSep: Avec séparation
+sinSep: Adjacent
+conCapa: Avec des couches
+TOTAL_LOADS: Charge totale
+TOTAL_LOADS_V: Charge totale en vain
+TOTAL_LOADS_S: Charge totale par support
+SECTION: Section %index%. %length%m

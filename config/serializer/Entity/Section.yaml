@@ -1,0 +1,27 @@
+App\Entity\Section:
+    attributes:
+        id:
+            groups: ["api_response"]
+        name:
+            groups: ["api_response"]
+        description:
+            groups: ["api_response"]
+        length:
+            groups: ["api_response"]
+        distance:
+            groups: ["api_response"]
+        traySystemId:
+            groups: ["api_response"]
+        finishId:
+            groups: ["api_response"]
+        extension:
+            groups: ["api_response"]
+        trayId:
+            groups: ["api_response"]
+        condition:
+            groups: ["api_response"]
+        totalSection:
+            groups: ["api_response"]
+        maxHeight:
+            groups: ["api_response"]
+

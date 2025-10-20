@@ -1,0 +1,46 @@
+########################
+# Symfony / PHP project #
+########################
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Runtime/cache
+/var/
+!/var/.gitkeep
+
+# Public build artifacts
+/public/bundles/
+/public/build/
+
+
+# Composer
+/composer.phar
+
+# PHPUnit / Coverage
+.phpunit.result.cache
+/coverage/
+/phpunit.xml
+
+# Logs
+*.log
+
+# Static analysis / CS fixer caches
+/.php-cs-fixer.cache
+/.php-cs-fixer.php
+/.php-cs-fixer.dist.php
+/.phpstan-cache/
+
+# IDE/editor
+/.idea/
+/.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large/binary convenience
+*.deb
+

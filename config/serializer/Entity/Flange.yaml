@@ -1,0 +1,6 @@
+App\Entity\Flange:
+    attributes:
+        id:
+            groups: ["api_response"]
+        name:
+            groups: ["api_response"]

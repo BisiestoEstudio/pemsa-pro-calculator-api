@@ -1,0 +1,10 @@
+App\Model\Catalog\CatalogView:
+    attributes:
+        id:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        reference:
+            groups: ['api_response']
+        link:
+            groups: ['api_response']

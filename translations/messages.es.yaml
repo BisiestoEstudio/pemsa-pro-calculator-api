@@ -1,0 +1,40 @@
+FOOTER_LEGAL: >
+    Toda información incluida en este documento es propiedad de Pemsa®. 
+    Dicha información no podrá ser reproducida, total o parcialmente, ni divulgada a terceros, ni utilizada para cualquier otro propósito, 
+    sin consentimiento previo y expreso y por escrito de Pemsa®. 
+    Todos los derechos de Propiedad Intelectual e Industrial que eventualmente puedan 
+    recaer sobre esta documentación, incluyendo Know-how, patentes, diseño industrial o 
+    cualesquiera otros derechos, pertenecen a Pemsa®. Pemsa, Rejiband, Pemsaband, Inducanal, Rejitech, Megaband, 
+    Pemsaflex son marcas registradas propiedad de Pemsa Cable Management, S.A.
+SUMMARY: Resumen del proyecto
+TOTALS: Totales
+PARAMETERS: Parámetros de cálculo
+LENGTH: Longitud del tramo
+DISTANCE: Distancia entre soportes
+TRAY_SYSTEM: Sistema de bandejas
+FINISH: Sistema de protección
+EXTENSION: Factor de ampliación (%)
+SELECTED_CABLES: Cables seleccionados
+MANUFACTURER: Fabricante
+DESIGNATION: Designación
+COMMERCIAL_BRAND: Marca comercial
+NUMBER_BY_SECTION: NºxSección (mm2)
+DIAMETER: Diámetro (mm)
+WEIGHT: Peso (kg / m)
+UNITS: Unidades
+WITH_EXTENSION_FACTOR: Con el factor de ampliación utilizado
+TOTAL_WEIGHT: Peso total de los cables
+REQUIRED_SECTION: Sección total requerida
+MAX_DIAMETER: Diámetro mayor
+SELECTED_TRAY: Bandeja seleccionada
+USEFUL_SECTION: Sección útil
+MAX_LOAD: Carga máxima bandeja
+CABLES_PLACEMENT: Disposición de los cables
+CABLES_HEIGHT: Altura aprox. de los cables
+conSep: Con separación
+sinSep: Contiguos
+conCapa: Cables en varias capas
+TOTAL_LOADS: Cargas totales
+TOTAL_LOADS_V: Carga total en vano
+TOTAL_LOADS_S: Carga total en cada soporte
+SECTION: Tramo %index%. %length%m

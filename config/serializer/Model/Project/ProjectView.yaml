@@ -1,0 +1,12 @@
+App\Model\Project\ProjectView:
+    attributes:
+        id:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        description:
+            groups: ['api_response']
+        sections:
+            groups: ['api_response']
+        hasDeprecatedInfo:
+            groups: ['api_response']

@@ -1,0 +1,40 @@
+FOOTER_LEGAL: >
+    Any information included in this document is property of Pemsa®. 
+    It cannot be copied, total or partially, nor disclosed to third parties 
+    nor used without the explicit and written authorization by Pemsa®. 
+    These documents total or partially, can be subject to patent and/or be patent pending and 
+    therefore protected by intellectual and industrial property rights. 
+    Pemsa, Rejiband, Pemsaband, Inducanal, Rejitech, Megaband, Pemsaflex are 
+    registered trademarks property of "Pemsa Cable Management, S.A."
+SUMMARY: Project summary
+TOTALS: Totals
+PARAMETERS: Parameters
+LENGTH: Section length
+DISTANCE: Supports distance
+TRAY_SYSTEM: Tray system
+FINISH: Protection system
+EXTENSION: Extension (%)
+SELECTED_CABLES: Selected cable
+MANUFACTURER: Manufacturer
+DESIGNATION: Designation
+COMMERCIAL_BRAND: Commercial brand
+NUMBER_BY_SECTION: NºxSection (mm2)
+DIAMETER: Diameter (mm)
+WEIGHT: Weight (kg / m)
+UNITS: Units
+WITH_EXTENSION_FACTOR: With this extension factor
+TOTAL_WEIGHT: Total cables weight
+REQUIRED_SECTION: Total required section
+MAX_DIAMETER: Max diameter
+SELECTED_TRAY: Selected tray
+USEFUL_SECTION: Useful section
+MAX_LOAD: Max load
+CABLES_PLACEMENT: Cables placement
+CABLES_HEIGHT: Cables height
+conSep: With separation
+sinSep: Adjacent
+conCapa: With layers
+TOTAL_LOADS: Total load 
+TOTAL_LOADS_V: Total load in vain
+TOTAL_LOADS_S: Total load by support
+SECTION: Section %index%. %length%m

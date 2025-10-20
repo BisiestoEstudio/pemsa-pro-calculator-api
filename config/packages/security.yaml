@@ -1,0 +1,45 @@
+security:
+    password_hashers:
+        Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface: 'auto'
+    providers:
+        app_user_provider:
+            entity:
+                class: App\Entity\User
+        in_memory:
+            memory:
+                users:
+                    admin:
+                        password: "$2y$12$eCaLXO1KLA/Y/myoGMTbMueH0cElsALOb25Tamdd5uFGZtBzf5YHG"
+                        roles: 'ROLE_ADMIN'
+
+    enable_authenticator_manager: true
+    firewalls:
+        dev:
+            pattern: ^/(_(profiler|wdt)|css|images|js)/
+            security: false
+        api:
+            pattern: ^/api
+            stateless: true
+            entry_point: jwt
+            provider: app_user_provider
+            jwt: ~
+            refresh_jwt:
+                check_path: /api/token/refresh
+        admin:
+            pattern: ^/admin-cdhcj34df4
+            http_basic: ~
+            provider: in_memory
+
+    access_control:
+        - { path: ^/api/(authenticate|token/refresh), roles: PUBLIC_ACCESS }
+        - { path: ^/api,       roles: IS_AUTHENTICATED_FULLY }
+        - { path: admin-cdhcj34df4, roles: ROLE_ADMIN }
+
+when@test:
+    security:
+        password_hashers:
+            Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface:
+                algorithm: auto
+                cost: 4 # Lowest possible value for bcrypt
+                time_cost: 3 # Lowest possible value for argon
+                memory_cost: 10 # Lowest possible value for argon

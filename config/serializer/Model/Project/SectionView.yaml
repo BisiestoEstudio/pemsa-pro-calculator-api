@@ -1,0 +1,32 @@
+App\Model\Project\SectionView:
+    attributes:
+        id:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        notes:
+            groups: ['api_response']
+        length:
+            groups: ['api_response']
+        distance:
+            groups: ['api_response']
+        extensionType:
+            groups: ['api_response']
+        extension:
+            groups: ['api_response']
+        finishId:
+            groups: ['api_response']
+        cablesPlacement:
+            groups: ['api_response']
+        totalSection:
+            groups: ['api_response']
+        maxHeight:
+            groups: ['api_response']
+        traySystemId:
+            groups: ['api_response']
+        tray:
+            groups: ['api_response']
+        cables:
+            groups: ['api_response']
+        position:
+            groups: ['api_response']

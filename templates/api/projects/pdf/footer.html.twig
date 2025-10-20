@@ -1,0 +1,25 @@
+{% extends 'base_pdf.html.twig' %}
+
+{% block body %}
+<div class="footer">
+  <div class="media">
+    <div class="media-left">
+      <img 
+        src="{{ asset('images/qr.png') }}"
+        class="footer__qr"
+      >
+    </div>
+    <div class="media-body footer__content">
+      <div class="footer__title">
+        www.pemsa-rejiband.com
+        <img 
+          src="{{ absolute_url(asset('images/pdf-icons-footer.png')) }}"
+          class="footer__icons">  
+      </div>
+      <div class="footer__legal">
+        {{ 'FOOTER_LEGAL'|trans }} 
+      </div>
+  </div>
+</div>
+
+{% endblock %}

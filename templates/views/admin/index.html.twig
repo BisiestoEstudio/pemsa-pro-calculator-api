@@ -1,0 +1,27 @@
+{% extends 'views/base.html.twig' %}
+
+{% block body %}
+  <div class="container">
+    <h1 class="mb-4">Gestión de PIM</h1>
+    {% if app.request.query.get('success') %}
+    <div class="alert alert-success">
+      Los datos de {{ app.request.query.get('mode') == 'dev' ? 'test' : 'producción' }} se han importado correctamente
+    </div>
+    {% endif %}
+    <p>Desde aquí puedes lanzar manualmente el proceso de actualizar la base de datos con los datos actuales que haya en PIM</p>
+    <p><strong>Es importante que mientras dure el proceso no cierres la ventana del navegador para que pueda completarse.</strong></p>
+    <p>El proceso suele durar unos 3 minutos</p>
+    <div class="row">
+      <div class="col-4">
+        <a href="{{ path('app_admin_import_pim') }}" class="btn btn-info d-block">
+          Importar Datos de PIM
+        </a>
+      </div>
+      {# <div class="col-4">
+        <a href="{{ path('app_admin_import_pim', {'mode': 'dev' }) }}" class="btn btn-info d-block">
+          Importar Datos de PIM (test)
+        </a>
+      </div> #}
+    </div>
+  </div>
+{% endblock %}

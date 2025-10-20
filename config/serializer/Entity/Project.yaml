@@ -1,0 +1,14 @@
+App\Entity\Project:
+    attributes:
+        id:
+            groups: ["api_response"]
+        name:
+            groups: ["api_response"]
+        description:
+            groups: ["api_response"]
+        createdAtAsDate:
+            groups: ["api_response"]
+            serialized_name: createdAt
+        updatedAt:
+            groups: ["api_response"]
+            serialized_name: updatedAt

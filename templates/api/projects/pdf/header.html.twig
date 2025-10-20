@@ -1,0 +1,47 @@
+{% extends 'base_pdf.html.twig' %}
+
+{% block body %}
+<div class="header">
+  <div class="header__first">
+    <div class="row">
+      <div class="col col_half">
+        <img class="header__logo" src="{{ absolute_url(asset('images/logo.png')) }}">
+      </div>
+      <div class="col col_half">
+        <div class="header__logo-informe">
+          <img src="{{ absolute_url(asset('images/logo_informe.png')) }}">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="header__second">
+    <div class="row">
+      <div class="col col_double-third">
+        <div class="header__project-name">
+          {{ project.name }}
+        </div>
+      </div>
+      <div class="col col_third">
+        <div class="header__pager">
+          <span class="page"></span>/<span class="topage"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function subst() {
+    var vars={};
+    var x=document.location.search.substring(1).split('&');
+    for(var i in x) {var z=x[i].split('=',2);vars[z[0]] = unescape(z[1]);}
+    var x=['frompage','topage','page','webpage','section','subsection','subsubsection'];
+    for(var i in x) {
+      var y = document.getElementsByClassName(x[i]);
+      for(var j=0; j<y.length; ++j) y[j].textContent = vars[x[i]];
+    }
+  }
+  subst();
+</script>
+
+{% endblock %}

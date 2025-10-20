@@ -1,0 +1,20 @@
+App\Model\Cable\CableView:
+    attributes:
+        id:
+            groups: ['api_response']
+        manufacturer:
+            groups: ['api_response']
+        name:
+            groups: ['api_response']
+        brand:
+            groups: ['api_response']
+        conductingSection:
+            groups: ['api_response']
+        diameter:
+            groups: ['api_response']
+        weight:
+            groups: ['api_response']
+        notes:
+            groups: ['api_response']
+        isEditable:
+            groups: ['api_response']
